@@ -1,0 +1,8 @@
+{
+  "headers": "From: IT Helpdesk <it@example.com>\nReply-To: IT Helpdesk <it@example.com>\nAuthentication-Results: mx.example.com; spf=pass smtp.mailfrom=example.com; dkim=pass header.d=example.com; dmarc=pass header.from=example.com",
+  "sender": "IT Helpdesk <it@example.com>",
+  "reply_to": "IT Helpdesk <it@example.com>",
+  "subject": "Scheduled maintenance notice",
+  "body": "Reminder: payroll systems will be unavailable Saturday from 10:00 to 11:00.",
+  "urls": ["https://intranet.example.com/status"]
+}
